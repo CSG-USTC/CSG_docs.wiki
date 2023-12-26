@@ -17,8 +17,6 @@ We use ``VS code`` for programing
 
 We use ``linux`` system for daily research
 
-We use ``sphinx`` for documentation: https://sphinx-tutorial.readthedocs.io/
-
 1.2.1 Reading list
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
