@@ -1,0 +1,54 @@
+1. Introduction
+=================
+
+Welcome to join the Computational Seismology Group at the USTC.
+
+.. contents::
+    :local:
+    :depth: 3
+
+1.1 Advices for new members
+-----------------------------------
+
+1.2.1 Daily research tools
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+We use ``VS code`` for programing
+
+We use ``linux`` system for daily research
+
+We use ``sphinx`` for documentation: https://sphinx-tutorial.readthedocs.io/
+
+1.2.1 Reading list
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Learning SPECFEM**
+
+Spectral-element method:
+
+Adjoint-state method:
+
+1.2 Computational resources
+------------------------------------------------
+Our computational facilities consist of a small cluster at Room 1116 and a set of workstations.
+
+1.2.1 Clusters
+~~~~~~~~~~~~~~~~~~~~~~~~~
+Name: Julia
+
+Location: 1116
+
+OS： Ubuntu 20.04LTS
+
+1. **Manage node** (``manage``): CPU 20 Cores, 128G, 2x480G SSD, 480TB, 100Gb Infiniband
+2. **Computational nodes** (``node01`` to ``node04``): CPU 56Cores, 512G, 2x480G SSD, 100Gb Infiniband
+3. **Infiniband IB switchboard**: 100Gb Infiniband
+4. **Manage switchboard**：24
+
+Software installed：
+
+
+1.2.2 Work stations
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+1. **Dell workstation T3460**: 
