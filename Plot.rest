@@ -1,0 +1,15 @@
+4. Plot
+==================
+
+This tutorial will teach you how to perform an iterative full waveform inversion with **FWAT** and **SPECFEM3D**.
+
+.. contents::
+    :local:
+    :depth: 3
+
+4.1 GMT
+-----------------------------------
+GMT中文手册: https://docs.gmt-china.org/latest/
+
+4.2 Paraview
+------------------------------------------------
